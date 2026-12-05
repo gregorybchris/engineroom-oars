@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>EngineRoom Oars</title>
+    <meta name="description" content="Browse and search rowing clubs' oar blades. Download each design as an SVG or a PNG." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <meta property="og:title" content="EngineRoom Oars" />
+    <meta property="og:image" content="/og-image.png" />
+    <script>
+      // Light is the default. Dark applies only if it was chosen here before.
+      try {
+        if (localStorage.getItem("oars-theme") === "dark") document.documentElement.dataset.theme = "dark";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/site/main.tsx"></script>
+  </body>
+</html>
