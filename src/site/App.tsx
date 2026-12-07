@@ -59,7 +59,7 @@ function Browse({ data, error }: { data: SiteData | null; error: string | null }
   const [cols, setCols] = useState(2);
 
   const deferred = useDeferredValue(filters);
-  const list = useMemo(() => order(applyFilters(clubs, deferred), deferred.sort, deferred.q), [clubs, deferred]);
+  const list = useMemo(() => order(applyFilters(clubs, deferred), deferred.sort, deferred.q, deferred.seed), [clubs, deferred]);
   const opened = useMemo(() => clubs.find((c) => c.slug === open) ?? null, [clubs, open]);
   const rows = useMemo(() => {
     const out: SiteClub[][] = [];

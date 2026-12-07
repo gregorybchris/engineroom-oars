@@ -2,20 +2,33 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { PAGES } from "./router";
 import type { SiteClub } from "./types";
 
-export type Sort = "name" | "country";
+export type Sort = "name" | "country" | "shuffle";
 export const FACETS = ["country", "city", "type"] as const;
 export type Facet = (typeof FACETS)[number];
 
 export interface Filters {
   q: string;
   sort: Sort;
+  /** Picks the order when sort is "shuffle", so a shuffled list can be shared as a link. */
+  seed: number;
   facets: Record<Facet, string[]>;
 }
 
 export const SORTS: Array<{ value: Sort; label: string }> = [
   { value: "name", label: "Name, A to Z" },
   { value: "country", label: "Country, then city" },
+  { value: "shuffle", label: "Shuffled" },
 ];
+
+/** A new seed for a shuffle: a short positive number, so the link stays short. */
+export const newSeed = () => 1 + Math.floor(Math.random() * 999_999);
+
+/** A stable pseudo-random number for a club and seed (FNV-1a), so the same seed gives the same order. */
+function shuffleKey(slug: string, seed: number) {
+  let h = 0x811c9dc5 ^ seed;
+  for (let i = 0; i < slug.length; i++) h = Math.imul(h ^ slug.charCodeAt(i), 0x01000193);
+  return Math.imul(h ^ (h >>> 15), 0x2c1b3c6d) >>> 0;
+}
 
 export function valuesOf(c: SiteClub, f: Facet): string[] {
   if (f === "country") return [c.country];
@@ -48,12 +61,14 @@ export function applyFilters(clubs: SiteClub[], f: Filters, skip?: Facet): SiteC
 const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
 
 /** Sorts, then puts name matches first so "tacoma" finds Tacoma Rowing before clubs in Tacoma. */
-export function order(clubs: SiteClub[], sort: Sort, q: string): SiteClub[] {
+export function order(clubs: SiteClub[], sort: Sort, q: string, seed = 0): SiteClub[] {
   const name = (a: SiteClub, b: SiteClub) => collator.compare(a.name, b.name);
   const by = sort === "country"
     ? (a: SiteClub, b: SiteClub) => collator.compare(a.country, b.country) || Number(!a.location) - Number(!b.location) || collator.compare(a.location, b.location) || name(a, b)
     : name;
-  const sorted = [...clubs].sort(by);
+  const sorted = sort === "shuffle"
+    ? clubs.map((c) => ({ c, k: shuffleKey(c.slug, seed) })).sort((a, b) => a.k - b.k || name(a.c, b.c)).map((x) => x.c)
+    : [...clubs].sort(by);
   const needle = fold(q.trim());
   if (!needle) return sorted;
   const rank = (c: SiteClub) => {
@@ -64,7 +79,7 @@ export function order(clubs: SiteClub[], sort: Sort, q: string): SiteClub[] {
 }
 
 const EMPTY = () => Object.fromEntries(FACETS.map((k) => [k, []])) as unknown as Filters["facets"];
-export const DEFAULTS = (): Filters => ({ q: "", sort: "name", facets: EMPTY() });
+export const DEFAULTS = (): Filters => ({ q: "", sort: "name", seed: 0, facets: EMPTY() });
 
 /** A club's own address is /<slug>. Slugs are lowercase words joined by hyphens. */
 const SLUG_PATH = /^\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/;
@@ -74,6 +89,7 @@ function read(): { filters: Filters; open: string | null } {
   const f = DEFAULTS();
   f.q = p.get("q") ?? "";
   f.sort = SORTS.find((s) => s.value === p.get("sort"))?.value ?? "name";
+  if (f.sort === "shuffle") f.seed = Number(p.get("seed")) || newSeed();
   for (const k of FACETS) f.facets[k] = p.getAll(k);
   // /<slug> opens a club. ?club=<slug> still works for older links, and is rewritten to /<slug>.
   const slug = location.pathname.match(SLUG_PATH)?.[1];
@@ -86,6 +102,7 @@ export function urlFor(filters: Filters, open: string | null) {
   const p = new URLSearchParams();
   if (filters.q) p.set("q", filters.q);
   if (filters.sort !== "name") p.set("sort", filters.sort);
+  if (filters.sort === "shuffle") p.set("seed", String(filters.seed));
   for (const k of FACETS) for (const v of filters.facets[k]) p.append(k, v);
   const qs = p.toString();
   return `/${open ?? ""}${qs ? `?${qs}` : ""}`;
@@ -93,19 +110,26 @@ export function urlFor(filters: Filters, open: string | null) {
 
 /**
  * Filters and the open club, kept in the URL so a search or a club can be shared as a link.
- * Opening a club adds a history entry, so the phone's Back button closes it.
+ * Opening a club or shuffling adds a history entry, so the phone's Back button closes the club
+ * or returns to the previous order.
  */
 export function useUrlState() {
   const [state, setState] = useState(read);
   const { filters, open } = state;
   const was = useRef(open);
+  const wasSeed = useRef(filters.sort === "shuffle" ? filters.seed : 0);
 
   useEffect(() => {
     const url = urlFor(filters, open);
     const opened = open !== null && was.current === null;
     was.current = open;
+    const seed = filters.sort === "shuffle" ? filters.seed : 0;
+    const shuffled = seed !== 0 && seed !== wasSeed.current;
+    wasSeed.current = seed;
     if (location.pathname + location.search === url) return; // Back, Forward or first load: already there
     if (opened) history.pushState({ sheet: true }, "", url);
+    // Each shuffle gets its own entry, so Back returns to the order before it.
+    else if (shuffled) history.pushState(null, "", url);
     else history.replaceState(history.state, "", url);
   }, [filters, open]);
 
@@ -120,7 +144,7 @@ export function useUrlState() {
     (k: Facet, v: string[]) => setState((s) => ({ ...s, filters: { ...s.filters, facets: { ...s.filters.facets, [k]: v } } })),
     [],
   );
-  const clear = useCallback(() => setState((s) => ({ ...s, filters: { ...DEFAULTS(), sort: s.filters.sort } })), []);
+  const clear = useCallback(() => setState((s) => ({ ...s, filters: { ...DEFAULTS(), sort: s.filters.sort, seed: s.filters.seed } })), []);
   const setOpen = useCallback((slug: string | null) => {
     // Closing a club we opened here goes back, so Back doesn't reopen it afterwards.
     if (slug === null && history.state?.sheet) history.back();

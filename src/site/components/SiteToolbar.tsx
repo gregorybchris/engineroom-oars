@@ -1,12 +1,13 @@
-import { ArrowUpDown, Search, X } from "lucide-react";
+import { ArrowUpDown, Search, Shuffle, X } from "lucide-react";
 import { forwardRef, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Input } from "@/components/ui/misc";
 import { MultiSelect, type Choice } from "@/components/ui/multi-select";
 import { Select } from "@/components/ui/select";
+import { Tip } from "@/components/ui/tooltip";
 import { flag } from "@/lib/flag";
-import { applyFilters, FACETS, SORTS, valuesOf, type Facet, type Filters, type Sort } from "../filters";
+import { applyFilters, FACETS, newSeed, SORTS, valuesOf, type Facet, type Filters, type Sort } from "../filters";
 import type { SiteClub } from "../types";
 
 const LABEL: Record<Facet, string> = { country: "Country", city: "City", type: "Club type" };
@@ -104,7 +105,25 @@ export const SiteToolbar = forwardRef<
           </span>
           <div className="flex min-w-0 items-center gap-1.5">
             <ArrowUpDown className="size-3.5 shrink-0 text-subtle" aria-hidden />
-            <Select aria-label="Sort by" value={filters.sort} onChange={(v) => update({ sort: v as Sort })} options={SORTS} className="h-10 w-auto sm:h-8" />
+            <Select
+              aria-label="Sort by"
+              value={filters.sort}
+              onChange={(v) => update(v === "shuffle" ? { sort: "shuffle", seed: newSeed() } : { sort: v as Sort })}
+              options={SORTS}
+              className="h-10 w-auto sm:h-8"
+            />
+            {/* Each press gives a new order. The seed is in the URL, so a shuffled list can be shared. */}
+            <Tip label="Shuffle">
+              <Button
+                size="icon"
+                aria-label="Shuffle clubs"
+                aria-pressed={filters.sort === "shuffle"}
+                onClick={() => update({ sort: "shuffle", seed: newSeed() })}
+                className="size-10 sm:size-8 aria-pressed:text-fg"
+              >
+                <Shuffle />
+              </Button>
+            </Tip>
           </div>
         </div>
       </div>
