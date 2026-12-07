@@ -1,4 +1,4 @@
-import { Info, Mail } from "lucide-react";
+import { House, Info, Mail } from "lucide-react";
 import { forwardRef } from "react";
 import { Shell } from "@/components/Shell";
 import { Button } from "@/components/ui/button";
@@ -6,9 +6,13 @@ import { Tip } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 import { Link, type Page } from "../router";
 
-/** The public page's window: the logo goes home, and Contact and About sit beside the theme switch. */
+/** The public page's window: the logo goes home, and Home, Contact and About sit beside the theme switch.
+ * On phones Home and About are icons and Contact keeps its word; from 640px up all three have words. */
 export const SiteShell = forwardRef<HTMLDivElement, { page: Page; children: React.ReactNode }>(function SiteShell({ page, children }, ref) {
   const on = "border-border-strong bg-hover";
+  // On phones an icon, 40px tall and 36px wide so four buttons fit beside the logo at 320px;
+  // from 640px up a normal button with room for its word.
+  const iconOnPhones = "h-10 w-9 px-0 sm:h-8 sm:w-auto sm:px-3";
   return (
     <Shell
       ref={ref}
@@ -19,7 +23,15 @@ export const SiteShell = forwardRef<HTMLDivElement, { page: Page; children: Reac
       )}
       top={
         <>
-          <Button asChild className={cn("h-10 px-3 sm:h-8", page === "contact" && on)}>
+          <Tip label="All clubs">
+            <Button asChild className={cn(iconOnPhones, page === "browse" && on)}>
+              <Link href="/" aria-label="Home: all clubs" aria-current={page === "browse" ? "page" : undefined}>
+                <House />
+                <span className="hidden sm:inline">Home</span>
+              </Link>
+            </Button>
+          </Tip>
+          <Button asChild className={cn("h-10 px-2.5 sm:h-8 sm:px-3", page === "contact" && on)}>
             <Link href="/contact" aria-label="Contact" aria-current={page === "contact" ? "page" : undefined}>
               <Mail className="text-subtle" />
               {/* The word shows from 360px up; narrower phones get the icon alone. */}
@@ -27,9 +39,10 @@ export const SiteShell = forwardRef<HTMLDivElement, { page: Page; children: Reac
             </Link>
           </Button>
           <Tip label="About">
-            <Button asChild size="icon" className={cn("size-10 sm:size-8", page === "about" && on)}>
+            <Button asChild className={cn(iconOnPhones, page === "about" && on)}>
               <Link href="/about" aria-label="About EngineRoom Oars" aria-current={page === "about" ? "page" : undefined}>
                 <Info />
+                <span className="hidden sm:inline">About</span>
               </Link>
             </Button>
           </Tip>

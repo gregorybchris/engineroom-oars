@@ -43,12 +43,12 @@ export function TopBar({ children, home }: { children?: React.ReactNode; home?: 
       </div>
   );
   return (
-    <header className="dotted-b flex h-14 shrink-0 items-center justify-between gap-3 px-4 sm:h-12 md:px-6">
+    <header className="dotted-b flex h-14 shrink-0 items-center justify-between gap-2 px-3 sm:h-12 sm:gap-3 sm:px-4 md:px-6">
       {home ? home(logo) : logo}
-      <div className="flex items-center gap-1.5">
+      <div className="flex items-center gap-1 sm:gap-1.5">
         {children}
         <Tip label={theme === "dark" ? "Light theme" : "Dark theme"}>
-          <Button size="icon" className="size-10 sm:size-8" onClick={toggle} aria-label={theme === "dark" ? "Use light theme" : "Use dark theme"}>
+          <Button size="icon" className="h-10 w-9 sm:size-8" onClick={toggle} aria-label={theme === "dark" ? "Use light theme" : "Use dark theme"}>
             {theme === "dark" ? <Sun /> : <Moon />}
           </Button>
         </Tip>

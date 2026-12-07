@@ -9,6 +9,7 @@ function Signature() {
   const [missing, setMissing] = useState(false);
   return (
     <div className="dotted-t pt-5" data-signature>
+      <p className="mb-3 text-[15px] leading-6 text-muted">Thanks for stopping by,</p>
       {missing ? (
         <p className="text-[15px] font-medium text-fg">Chris Gregory</p>
       ) : (
@@ -31,7 +32,7 @@ export function About() {
   return (
     <PageColumn
       title="About EngineRoom Oars"
-      intro="EngineRoom Oars is a library of rowing blade designs. You can look up a club, see its colors, and download its blade for a website, a regatta program, or anywhere else it's useful."
+      intro="EngineRoom Oars is a library of rowing blade designs. You can look up a club and download its oar for whatever your purposes may be."
     >
       <Section title="Thanks to OarSpotter">
         <p>
@@ -39,7 +40,7 @@ export function About() {
           <a href="https://www.oarspotter.com" target="_blank" rel="noreferrer" className={ext}>OarSpotter</a>, created by Doug Rathburn,
           and{" "}
           <a href="https://www.oarspotter.com/thanks.html" target="_blank" rel="noreferrer" className={ext}>everyone who has contributed designs</a>{" "}
-          to it over the years. Their collection is the foundation this one is built on, and I'm grateful for it.
+          to it over the years. Doug's collection is a labor of love that made this site possible.
         </p>
       </Section>
 
@@ -49,16 +50,15 @@ export function About() {
 
       <Section title="Checked by a person">
         <p>
-          I reviewed every design on this site carefully, by hand, before adding it. I try hard to get each one right, but I can't
-          promise they're all perfect. Clubs update their colors, and sources don't always agree.
+          Every design on this site was reviewed manually by me, often against multiple sources. I tried hard to get each one right, but I can't
+          promise they're all perfect.
         </p>
       </Section>
 
       <Section title="Something wrong or missing?">
         <p>
-          If a design is wrong, or you'd like to send one in, please get in touch on the{" "}
-          <Link href="/contact" className={ext}>contact page</Link>. Corrections and new clubs are always welcome, and they make the
-          library better for everyone.
+          If a design is wrong, or you'd like to send a new one in, please get in touch on the{" "}
+          <Link href="/contact" className={ext}>contact page</Link>.
         </p>
       </Section>
 
