@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { Plugin } from "vite";
+import { loadEnv, type Plugin } from "vite";
+import { POST as uploadPhoto } from "../api/upload.ts";
 import { SITE_DATA_URL } from "../src/site/types.ts";
 import { buildSiteData } from "./site.ts";
 
@@ -11,6 +12,8 @@ export function siteDev(root: string): Plugin {
     name: "oars-site-dev",
     apply: "serve",
     configureServer(server) {
+      // The Blob token, from .env.local (`vercel env pull .env.local`), for the photo upload route below.
+      process.env.BLOB_READ_WRITE_TOKEN ??= loadEnv(server.config.mode, root, "BLOB_").BLOB_READ_WRITE_TOKEN;
       let cache: string | null = null;
       let timer: NodeJS.Timeout | undefined;
       const changed = () => {
@@ -37,6 +40,20 @@ export function siteDev(root: string): Plugin {
             res.statusCode = 500;
             res.end(JSON.stringify({ error: e instanceof Error ? e.message : String(e) }));
           }
+          return;
+        }
+        if (pathname === "/api/upload" && req.method === "POST") {
+          // Same function Vercel runs in production.
+          const chunks: Buffer[] = [];
+          req.on("data", (c: Buffer) => chunks.push(c));
+          req.on("end", async () => {
+            const headers = new Headers();
+            for (const [k, v] of Object.entries(req.headers)) if (typeof v === "string") headers.set(k, v);
+            const r = await uploadPhoto(new Request(`http://${req.headers.host}${req.url}`, { method: "POST", headers, body: Buffer.concat(chunks) }));
+            res.statusCode = r.status;
+            res.setHeader("content-type", "application/json");
+            res.end(await r.text());
+          });
           return;
         }
         if (!pathname.startsWith("/svgs/")) return next();

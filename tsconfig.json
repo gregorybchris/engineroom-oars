@@ -5,5 +5,5 @@
     "resolveJsonModule": true, "lib": ["ES2022", "DOM", "DOM.Iterable"], "jsx": "react-jsx", "noEmit": true,
     "types": ["vite/client", "node"], "paths": { "@/*": ["./src/*"] }, "allowImportingTsExtensions": true
   },
-  "include": ["src", "server", "scripts", "vite.config.ts"]
+  "include": ["src", "server", "scripts", "api", "vite.config.ts"]
 }

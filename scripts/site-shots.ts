@@ -239,6 +239,25 @@ for (const w of WIDTHS) {
 // Header buttons, the About page, and the Contact page's two forms.
 {
   const ctx = await browser.newContext({ ...devices["iPhone 13"] });
+  // Never reach the real Formspree form: answer each send with the next reply in this list.
+  const replies: { status: number; body: unknown }[] = [];
+  const sent: string[] = [];
+  await ctx.route("https://formspree.io/**", async (route) => {
+    sent.push(route.request().postDataBuffer()?.toString("latin1") ?? "");
+    const r = replies.shift() ?? { status: 500, body: {} };
+    await route.fulfill({ status: r.status, contentType: "application/json", body: JSON.stringify(r.body) });
+  });
+  // Nor the real Blob store: hand out a fake upload token, and accept each photo at a made-up address.
+  const uploaded: string[] = [];
+  await ctx.route("**/api/upload", (route) =>
+    route.fulfill({ contentType: "application/json", body: JSON.stringify({ type: "blob.generate-client-token", clientToken: "vercel_blob_client_teststore_x" }) }),
+  );
+  await ctx.route("https://vercel.com/api/blob/**", async (route) => {
+    const name = new URL(route.request().url()).searchParams.get("pathname") ?? "";
+    const url = `https://teststore.public.blob.vercel-storage.com/${name}`;
+    uploaded.push(name);
+    await route.fulfill({ contentType: "application/json", body: JSON.stringify({ url, downloadUrl: `${url}?download=1`, pathname: name, contentType: "image/png", contentDisposition: "inline" }) });
+  });
   const u = await ctx.newPage();
   u.on("pageerror", (e) => console.log("PAGE ERROR", e.message));
   const at = () => new URL(u.url()).pathname + new URL(u.url()).search;
@@ -275,23 +294,34 @@ for (const w of WIDTHS) {
   check("an idea needs a message and an email", (await u.getByText("Please write a message.").count()) === 1 && (await u.getByText("Please add your email").count()) === 1);
   await u.getByLabel("Your email").fill("rower@example.com");
   await u.getByLabel("Message").fill("Lovely site.");
+  replies.push({ status: 200, body: { ok: true } });
   await u.getByRole("button", { name: "Send" }).click();
-  await u.getByRole("status").waitFor();
-  check("sending says it isn't set up yet", /isn't set up yet/.test(await u.getByRole("status").innerText()));
+  await u.getByText("Thanks, your message was sent.").waitFor();
+  const idea = sent.at(-1) ?? "";
+  check("the message goes to Formspree with its fields", ["rower@example.com", "Lovely site.", "An idea for the site", 'name="topic"'].every((x) => idea.includes(x)));
+  await shot(u, "contact-sent-phone");
+  await u.getByRole("button", { name: "Send another message" }).click();
+  check("sending another clears the message", (await u.getByLabel("Message").inputValue()) === "");
   await pick("A design is wrong");
-  check("a wrong design asks which club", JSON.stringify(await labels()) === JSON.stringify(["Topic", "Which club?", "What's wrong with it?", "Photos (optional)", "Add photos Tap to choose, or drop them here. Up to 10, 15 MB each.", "Your email"]), await labels());
+  check("a wrong design asks which club", JSON.stringify(await labels()) === JSON.stringify(["Topic", "Which club?", "What's wrong with it?", "Photos (optional)", "Add photos Tap to choose, or drop them here. Up to 10, 30 MB each.", "Your email"]), await labels());
   check("answers carry over between topics", (await u.getByLabel("Your email").inputValue()) === "rower@example.com");
   await u.locator("input[type=file]").setInputFiles([{ name: "oar.png", mimeType: "image/png", buffer: PIXEL }]);
   check("a wrong design can include photos", (await u.getByRole("list", { name: "Chosen photos" }).locator("li").count()) === 1);
   await u.getByLabel("Which club?").fill("Tacoma Rowing");
   await u.getByLabel("What's wrong with it?").fill("The red is too bright.");
+  replies.push({ status: 422, body: { errors: [{ code: "EMAIL_INVALID", message: "Please give a valid email." }] } });
   await u.getByRole("button", { name: "Send" }).click();
+  await u.getByRole("alert").waitFor();
   check("photos are optional for a wrong design", (await u.locator("form [id$=-error]").count()) === 0);
+  const design = sent.at(-1) ?? "";
+  check("photos go to Blob, and the message links to them", JSON.stringify(uploaded) === JSON.stringify(["contact/oar.png"]) && design.includes("https://teststore.public.blob.vercel-storage.com/contact/oar.png") && !design.includes("filename="), uploaded);
+  check("a refused send shows Formspree's reason and keeps the answers", /Please give a valid email/.test(await u.getByRole("alert").innerText()) && (await u.getByLabel("What's wrong with it?").inputValue()) === "The red is too bright.");
+  await shot(u, "contact-failed-phone");
   await u.getByRole("button", { name: "Remove oar.png" }).click();
 
   await pick("Register my club");
   check("the topic is in the address", at() === "/contact?topic=register", at());
-  check("registering asks for the club's details", JSON.stringify(await labels()) === JSON.stringify(["Topic", "Club name", "Club website", "Kind of club", "Photos of the blades", "Add photos Tap to choose, or drop them here. Up to 10, 15 MB each.", "About the club (optional)", "Your email"]), await labels());
+  check("registering asks for the club's details", JSON.stringify(await labels()) === JSON.stringify(["Topic", "Club name", "Club website", "Kind of club", "Photos of the blades", "Add photos Tap to choose, or drop them here. Up to 10, 30 MB each.", "About the club (optional)", "Your email"]), await labels());
   await u.getByRole("button", { name: "Register club" }).click();
   const errs = ["Please add the club's name.", "Please add the club's website.", "Please choose the kind of club.", "Please add at least one photo of the blades."];
   check("register needs name, website, kind of club and a photo", (await Promise.all(errs.map((e) => u.getByText(e).count()))).every((n) => n === 1));

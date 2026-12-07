@@ -1,11 +1,11 @@
-import { ImagePlus, Info, LoaderCircle, Send, X } from "lucide-react";
+import { CircleCheck, ImagePlus, LoaderCircle, Send, X } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input, Textarea } from "@/components/ui/misc";
 import { Select } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { PageColumn } from "../components/SiteShell";
-import { isEmail, MAX_IMAGE_MB, MAX_IMAGES, normalizeUrl, NotConnected, sendContact, TOPICS, type ContactMessage, type Topic } from "../contact";
+import { isEmail, MAX_IMAGE_MB, MAX_IMAGES, normalizeUrl, SendFailed, sendContact, TOPICS, type ContactMessage, type Topic } from "../contact";
 import type { SiteClub } from "../types";
 
 type Errors = Record<string, string>;
@@ -127,7 +127,9 @@ export function Contact({ clubs }: { clubs: SiteClub[] }) {
   // The topic decides which fields show. It can come from the link, as in /contact?topic=design&club=<slug>.
   const [topic, setTopicState] = useState<Topic | "">(() => readTopic());
   const [errors, setErrors] = useState<Errors>({});
-  const [state, setState] = useState<"idle" | "sending" | "not-connected" | "failed">("idle");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "failed">("idle");
+  const [failure, setFailure] = useState("");
+  const [progress, setProgress] = useState<number | null>(null);
   const form = useRef<HTMLFormElement>(null);
 
   const [email, setEmail] = useState("");
@@ -189,13 +191,43 @@ export function Contact({ clubs }: { clubs: SiteClub[] }) {
         ? { kind: "register", email: email.trim(), clubName: clubName.trim(), website: normalizeUrl(website)!, clubType, about: info.trim(), images }
         : { kind: "feedback", email: email.trim(), topic: topic as Exclude<Topic, "register">, club: about && club === about.name ? about.slug : club.trim(), message: message.trim(), images: topic === "design" ? images : [] };
     setState("sending");
+    setProgress(null);
     try {
-      await sendContact(msg);
-      setState("idle");
+      await sendContact(msg, setProgress);
+      setState("sent");
+      window.scrollTo({ top: 0 });
     } catch (err) {
-      setState(err instanceof NotConnected ? "not-connected" : "failed");
+      setFailure(err instanceof SendFailed ? err.message : "It couldn't be sent. Please check your connection and try again.");
+      setState("failed");
     }
   };
+
+  /** After a message is sent: clear what was written, keep the email and topic. */
+  const another = () => {
+    setMessage("");
+    setInfo("");
+    setImages([]);
+    setState("idle");
+  };
+
+  if (state === "sent") {
+    return (
+      <PageColumn title="Contact">
+        <div role="status" className="flex flex-col items-start gap-4 rounded-card border border-border bg-sunken px-4 py-5">
+          <div className="flex gap-2.5">
+            <CircleCheck className="mt-0.5 size-5 shrink-0 text-accent" />
+            <div className="flex flex-col gap-1">
+              <p className="text-[15px] font-medium text-fg">Thanks, your message was sent.</p>
+              <p className="text-[14px] leading-6 text-muted">{topic === "register" ? "I'll look at the photos and reply to you by email." : "If it needs a reply, I'll write back by email."}</p>
+            </div>
+          </div>
+          <Button type="button" variant="secondary" onClick={another} className="h-11 w-full text-[14px] sm:h-10 sm:w-auto sm:px-5">
+            Send another message
+          </Button>
+        </div>
+      </PageColumn>
+    );
+  }
 
   return (
     <PageColumn title="Contact" intro="Share what you think, point out a mistake, or send in your club's blades.">
@@ -253,18 +285,14 @@ export function Contact({ clubs }: { clubs: SiteClub[] }) {
           </Field>
         )}
 
-        {state === "not-connected" && (
-          <p role="status" className="flex gap-2 rounded-field border border-border bg-sunken px-3 py-2.5 text-[13px] leading-5 text-muted">
-            <Info className="mt-0.5 size-4 shrink-0 text-subtle" />
-            <span>Sending isn't set up yet, so this wasn't sent. Your answers are still here.</span>
-          </p>
-        )}
         {state === "failed" && (
-          <p role="alert" className="rounded-field border border-danger/25 bg-danger-soft px-3 py-2.5 text-[13px] text-danger">Something went wrong. Please try again.</p>
+          <p role="alert" className="rounded-field border border-danger/25 bg-danger-soft px-3 py-2.5 text-[13px] leading-5 text-danger">
+            {failure} Your answers are still here.
+          </p>
         )}
         <Button type="submit" variant="primary" disabled={state === "sending"} className="h-11 w-full text-[14px] sm:h-10 sm:w-auto sm:self-start sm:px-5">
           {state === "sending" ? <LoaderCircle className="animate-spin" /> : <Send />}
-          {topic === "register" ? "Register club" : "Send"}
+          {state === "sending" && progress !== null && progress < 1 ? `Uploading photos… ${Math.round(progress * 100)}%` : topic === "register" ? "Register club" : "Send"}
         </Button>
       </form>
     </PageColumn>

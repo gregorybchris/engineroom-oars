@@ -2,3 +2,5 @@ node_modules
 dist
 .shots
 .dev.log
+.env*.local
+.vercel
