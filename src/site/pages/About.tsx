@@ -40,7 +40,7 @@ export function About() {
           <a href="https://www.oarspotter.com" target="_blank" rel="noreferrer" className={ext}>OarSpotter</a>, created by Doug Rathburn,
           and{" "}
           <a href="https://www.oarspotter.com/thanks.html" target="_blank" rel="noreferrer" className={ext}>everyone who has contributed designs</a>{" "}
-          to it over the years. Doug's collection is a labor of love that made this site possible.
+          to it over the years. Doug's collection is a labor of love that inspired this project to be made and to be made free.
         </p>
       </Section>
 
