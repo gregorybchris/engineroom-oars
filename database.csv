@@ -51,7 +51,7 @@ sir-winston-churchill-secondary-school,Sir Winston Churchill Secondary School,Ca
 shawnigan-lake-school,Shawnigan Lake School,Canada,"Shawnigan Lake, BC",High School & Junior Programs,,svgs/shawnigan-lake-school.svg
 trinity-college-school,Trinity College School,Canada,"Port Hope, ON",High School & Junior Programs,http://www.tcs.on.ca/,
 upper-canada-college,Upper Canada College,Canada,"Toronto, ON",High School & Junior Programs,http://www.ucc.on.ca/,svgs/upper-canada-college.svg
-welland-centennial-secondary-school,Welland Centennial Secondary School,Canada,"Welland, ON",High School & Junior Programs,http://www.dsbn.edu.on.ca/,svgs/welland-centennial-secondary-school.svg
+welland-centennial-secondary-school,Welland Centennial Secondary School,Canada,"Welland, ON",High School & Junior Programs,https://centennial.dsbn.org/athletics/rowing,svgs/welland-centennial-secondary-school.svg
 west-niagara-secondary-school,West Niagara Secondary School,Canada,"Lincoln, ON",High School & Junior Programs,https://westdalerowing.wordpress.com/,svgs/west-niagara-secondary-school.svg
 west-park-secondary-school,West Park Secondary School,Canada,"St. Catharines, ON",High School & Junior Programs,,svgs/west-park-secondary-school.svg
 westdale-secondary-school,Westdale Secondary School,Canada,"Hamilton, ON",High School & Junior Programs,https://westdalerowing.wordpress.com/,svgs/westdale-secondary-school.svg
@@ -397,7 +397,7 @@ syracuse-university-men,Syracuse University - Men,USA,"Syracuse, NY",Colleges & 
 syracuse-university-women,Syracuse University - Women,USA,"Syracuse, NY",Colleges & Universities,http://cuse.com/index.aspx?path=rowing,svgs/syracuse-university-women.svg
 temple-university-men,Temple University - Men,USA,"Philadelphi, PA",Colleges & Universities,http://www.owlsports.com/sports/mcrew/,svgs/temple-university-men.svg
 temple-university-women,Temple University - Women,USA,"Philadelphi, PA",Colleges & Universities,http://www.owlsports.com/sports/wcrew/,svgs/temple-university-women.svg
-texas-a-and-m-university-college-station,Texas A & M University - College Station,USA,"College Station, TX",Colleges & Universities,http://crew.tamu.edu/,svgs/texas-a-and-m-university-college-station.svg
+texas-a-and-m-university-college-station,Texas A & M University - College Station,USA,"College Station, TX",Colleges & Universities,https://getinvolved.tamu.edu/org/crew,svgs/texas-a-and-m-university-college-station.svg
 texas-a-and-m-university-galveston,Texas A & M University - Galveston,USA,"Galveston, TX",Colleges & Universities,https://www.tamug.edu/,svgs/texas-a-and-m-university-galveston.svg
 texas-christian-university,Texas Christian University,USA,"Fort Worth, TX",Colleges & Universities,http://tcurowing.com/,svgs/texas-christian-university.svg
 thomas-jefferson-university,Thomas Jefferson University,USA,"Philadelphia, PA",Colleges & Universities,http://www.jeffersonrams.com/sports/wrowing/index,svgs/thomas-jefferson-university.svg
@@ -466,8 +466,8 @@ university-of-montana,University of Montana,USA,"Missoula, MT",Colleges & Univer
 university-of-nebraska,University of Nebraska,USA,"Lincoln, NE",Colleges & Universities,http://crec.unl.edu/crew/,svgs/university-of-nebraska.svg
 university-of-nevada-las-vegas,University of Nevada - Las Vegas,USA,"Las Vegas, NV",Colleges & Universities,https://involvementcenter.unlv.edu/organization/unlvrc,svgs/university-of-nevada-las-vegas.svg
 university-of-new-england,University of New England,USA,"Biddeford, ME",Colleges & Universities,https://www.facebook.com/UNECrewTeam/,svgs/university-of-new-england.svg
-university-of-new-hampshire-men,University of New Hampshire - Men,USA,"Durham, NH",Colleges & Universities,https://www.unh.edu/,svgs/university-of-new-hampshire-men.svg
-university-of-north-carolina-chapel-hill-men,University of North Carolina - Chapel Hill - Men,USA,"Chapel Hill, NC",Colleges & Universities,http://crew.web.unc.edu/,svgs/university-of-north-carolina-chapel-hill-men.svg
+university-of-new-hampshire-men,University of New Hampshire - Men,USA,"Durham, NH",Colleges & Universities,https://campusrec.unh.edu/programs/sport-clubs/rowing-men,svgs/university-of-new-hampshire-men.svg
+university-of-north-carolina-chapel-hill-men,University of North Carolina - Chapel Hill - Men,USA,"Chapel Hill, NC",Colleges & Universities,http://uncmenscrew.org/,svgs/university-of-north-carolina-chapel-hill-men.svg
 university-of-north-carolina-chapel-hill-women,University of North Carolina - Chapel Hill - Women,USA,"Chapel Hill, NC",Colleges & Universities,https://goheels.com/sports/womens-rowing,svgs/university-of-north-carolina-chapel-hill-women.svg
 university-of-north-carolina-charlotte,University of North Carolina - Charlotte,USA,"Charlotte, NC",Colleges & Universities,,
 university-of-north-carolina-wilmington,University of North Carolina - Wilmington,USA,"Wilmington, NC",Colleges & Universities,,svgs/university-of-north-carolina-wilmington.svg
@@ -538,7 +538,7 @@ wichita-state-university,Wichita State University,USA,"Wichita, KS",Colleges & U
 wilkes-university,Wilkes University,USA,"Wilkes-Barre, PA",Colleges & Universities,,svgs/wilkes-university.svg
 willamette-university,Willamette University,USA,"Salem, OR",Colleges & Universities,https://willamette.edu/,svgs/willamette-university.svg
 william-smith-college,William Smith College,USA,"Geneva, NY",Colleges & Universities,http://www.hwsathletics.com/index.aspx?path=wcrew&tab=rowing2,svgs/william-smith-college.svg
-williams-college-men,Williams College - Men,USA,"Williamstown, MA",Colleges & Universities,http://www.williams.edu/athletics/sport.php?sport=5,svgs/williams-college-men.svg
+williams-college-men,Williams College - Men,USA,"Williamstown, MA",Colleges & Universities,https://ephsports.williams.edu/sports/mens-crew,svgs/williams-college-men.svg
 winona-state-university,Winona State University,USA,"Winona, MN",Colleges & Universities,,svgs/winona-state-university.svg
 wittenberg-university,Wittenberg University,USA,"Springfield, OH",Colleges & Universities,,svgs/wittenberg-university.svg
 worcester-polytechnic-institute,Worcester Polytechnic Institute,USA,"Worcester, MA",Colleges & Universities,https://www.wpi.edu/academics,svgs/worcester-polytechnic-institute.svg
@@ -825,7 +825,7 @@ mid-hudson-rowing-association,Mid Hudson Rowing Association,USA,"Poughkeepsie, N
 millerrowing,MillerRowing,USA,"St. Charles, IL",Rowing Clubs,http://www.millerrowing.com/,svgs/millerrowing.svg
 milwaukee-rowing-club,Milwaukee Rowing Club,USA,"Milwaukee, WI",Rowing Clubs,http://www.milwaukeerowingclub.org/,svgs/milwaukee-rowing-club.svg
 minneapolis-rowing-club,Minneapolis Rowing Club,USA,"Minneapolis, MN",Rowing Clubs,http://www.mplsrowing.org/,svgs/minneapolis-rowing-club.svg
-minnesota-boat-club,Minnesota Boat Club,USA,"St. Paul, MN",Rowing Clubs,http://www.boatclub.org/,svgs/minnesota-boat-club.svg
+minnesota-boat-club,Minnesota Boat Club,USA,"St. Paul, MN",Rowing Clubs,https://www.minnesotaboatclub.org/,svgs/minnesota-boat-club.svg
 mission-bay-rowing-association,Mission Bay Rowing Association,USA,"San Diego, CA",Rowing Clubs,http://www.mbra.net/,svgs/mission-bay-rowing-association.svg
 monmouth-boat-club,Monmouth Boat Club,USA,"Red Bank, NJ",Rowing Clubs,https://monmouthboatclub.org/,svgs/monmouth-boat-club.svg
 montgomery-rowing-club,Montgomery Rowing Club,USA,"Montgomery, AL",Rowing Clubs,,svgs/montgomery-rowing-club.svg
@@ -929,7 +929,7 @@ potomac-boat-club,Potomac Boat Club,USA,"Washington, DC",Rowing Clubs,http://www
 prairie-rowing,Prairie Rowing,USA,"Redwood Shores, CA",Rowing Clubs,http://www.prairierowing.com/,svgs/prairie-rowing.svg
 prince-william-rowing-club,Prince William Rowing Club,USA,"Woodbridge, VA",Rowing Clubs,http://www.pwrc.org/,svgs/prince-william-rowing-club.svg
 pushaw-lake-rowing-club,Pushaw Lake Rowing Club,USA,"Orono, ME",Rowing Clubs,,svgs/pushaw-lake-rowing-club.svg
-putney-rowing-club,Putney Rowing Club,USA,"Putney, VT",Rowing Clubs,https://sites.google.com/site/putneyrowingclubsite/,svgs/putney-rowing-club.svg
+putney-rowing-club,Putney Rowing Club,USA,"Putney, VT",Rowing Clubs,https://putneyrowingclub.org/,svgs/putney-rowing-club.svg
 queen-city-rowing-club,Queen City Rowing Club,USA,"Cincinnati, OH",Rowing Clubs,,svgs/queen-city-rowing-club.svg
 quinsigamond-rowing-club,Quinsigamond Rowing Club,USA,"Shrewsbury, MA",Rowing Clubs,http://www.qrcrowing.org/,svgs/quinsigamond-rowing-club.svg
 quogue-fire-department-boat-club,Quogue Fire Department Boat Club,USA,"Quogue, NY",Rowing Clubs,,svgs/quogue-fire-department-boat-club.svg
@@ -1115,7 +1115,7 @@ absegami-high-school,Absegami High School,USA,"Galloway, NJ",High Schools & Scho
 academy-of-the-holy-angels,Academy of the Holy Angels,USA,"Demarest, NJ",High Schools & Scholastic Crews,http://www.bcrowingacademy.org/,svgs/academy-of-the-holy-angels.svg
 academy-of-the-holy-cross,Academy of the Holy Cross,USA,"Garrett Park, MD",High Schools & Scholastic Crews,http://www.academyoftheholycross.org/,svgs/academy-of-the-holy-cross.svg
 academy-of-the-holy-names,Academy of the Holy Names,USA,"Tampa, FL",High Schools & Scholastic Crews,https://www.holynamestpa.org/athletics/teams,svgs/academy-of-the-holy-names.svg
-academy-of-notre-dame-de-namur,Academy of Notre Dame de Namur,USA,"Villanova, PA",High Schools & Scholastic Crews,https://www.ndapa.org/page.cfm?p=1288&teamID=83,svgs/academy-of-notre-dame-de-namur.svg
+academy-of-notre-dame-de-namur,Academy of Notre Dame de Namur,USA,"Villanova, PA",High Schools & Scholastic Crews,https://www.ndapa.org/,svgs/academy-of-notre-dame-de-namur.svg
 agnes-irwin-school,Agnes Irwin School,USA,"Rosemont, PA",High Schools & Scholastic Crews,http://www.agnesirwin.org/,svgs/agnes-irwin-school.svg
 albemarle-high-school,Albemarle High School,USA,"Charlottesville, VA",High Schools & Scholastic Crews,http://www.ahs-crew.org/,svgs/albemarle-high-school.svg
 alexandria-city-high-school,Alexandria City High School,USA,"Alexandria, VA",High Schools & Scholastic Crews,https://www.titanrowing.org/,svgs/alexandria-city-high-school.svg
@@ -1327,7 +1327,7 @@ golden-state-rowing-club,Golden State Rowing Club,USA,"Oakland, CA",High Schools
 gonzaga-college-high-school,Gonzaga College High School,USA,"Washington, DC",High Schools & Scholastic Crews,http://www.gonzaga.org/crew,svgs/gonzaga-college-high-school.svg
 the-gow-school,The Gow School,USA,"South Wales, NY",High Schools & Scholastic Crews,http://www.gow.org/,svgs/the-gow-school.svg
 granby-high-school,Granby High School,USA,"Norfolk, VA",High Schools & Scholastic Crews,http://granbycrew.com/,svgs/granby-high-school.svg
-grand-haven-high-school,Grand Haven High School,USA,"Grand Haven, MI",High Schools & Scholastic Crews,https://www.ghaps.org/schools/secondary-schools/ghhs/,svgs/grand-haven-high-school.svg
+grand-haven-high-school,Grand Haven High School,USA,"Grand Haven, MI",High Schools & Scholastic Crews,https://springlakerowing.com/,svgs/grand-haven-high-school.svg
 grassfield-rowing,Grassfield Rowing,USA,"Chesapeake, VA",High Schools & Scholastic Crews,,svgs/grassfield-rowing.svg
 great-bridge-crew-club,Great Bridge Crew Club,USA,"Chesapeake, VA",High Schools & Scholastic Crews,http://www.greatbridgecrew.org/,svgs/great-bridge-crew-club.svg
 great-valley-high-school,Great Valley High School,USA,"Malvern, PA",High Schools & Scholastic Crews,https://gvco.org/,svgs/great-valley-high-school.svg
@@ -1452,13 +1452,13 @@ mcquaid-jesuit-high-school,McQuaid Jesuit High School,USA,"Rochester, NY",High S
 medford-high-school,Medford High School,USA,"Medford, MA",High Schools & Scholastic Crews,http://www.medfordrowing.org/,svgs/medford-high-school.svg
 melbourne-high-school-boys,Melbourne High School - Boys,USA,"Melbourne, FL",High Schools & Scholastic Crews,http://www.melhicrew.com/,svgs/melbourne-high-school-boys.svg
 melbourne-high-school-girls,Melbourne High School - Girls,USA,"Melbourne, FL",High Schools & Scholastic Crews,http://www.melhicrew.com/,svgs/melbourne-high-school-girls.svg
-mercer-junior-rowing-club,Mercer Junior Rowing Club,USA,"Princeton Junction, NJ",High Schools & Scholastic Crews,http://www.mjrc.org/,svgs/mercer-junior-rowing-club.svg
+mercer-junior-rowing-club,Mercer Junior Rowing Club,USA,"Princeton Junction, NJ",High Schools & Scholastic Crews,https://www.rowpnra.org/,svgs/mercer-junior-rowing-club.svg
 mercyhurst-preparatory-school,Mercyhurst Preparatory School,USA,"Erie, PA",High Schools & Scholastic Crews,http://www.mpslakers.com/,svgs/mercyhurst-preparatory-school.svg
 merion-mercy-academy,Merion Mercy Academy,USA,"Merion Station, PA",High Schools & Scholastic Crews,,svgs/merion-mercy-academy.svg
 methuen-high-school,Methuen High School,USA,"Methuen, MA",High Schools & Scholastic Crews,,svgs/methuen-high-school.svg
 miami-beach-juniors,Miami Beach Juniors,USA,"Miami Beach, FL",High Schools & Scholastic Crews,http://rowmiamibeach.com/,svgs/miami-beach-juniors.svg
 middlesex-school-boys,Middlesex School - Boys,USA,"Concord, MA",High Schools & Scholastic Crews,http://www.mxschool.edu/athletics/news/,svgs/middlesex-school-boys.svg
-middlesex-school-girls,Middlesex School - Girls,USA,"Concord, MA",High Schools & Scholastic Crews,http://www.mxschool.edu/athletics/news/,svgs/middlesex-school-girls.svg
+middlesex-school-girls,Middlesex School - Girls,USA,"Concord, MA",High Schools & Scholastic Crews,https://athletics.mxschool.edu/sports/womens-crew,svgs/middlesex-school-girls.svg
 middletown-high-school,Middletown High School,USA,"Middletown, CT",High Schools & Scholastic Crews,https://mhscrew.wixsite.com/rowing,svgs/middletown-high-school.svg
 milton-high-school,Milton High School,USA,"Milton, MA",High Schools & Scholastic Crews,,svgs/milton-high-school.svg
 milwaukee-rowing-club-juniors,Milwaukee Rowing Club Juniors,USA,"Milwaukee, WI",High Schools & Scholastic Crews,https://www.milwaukeerowingclub.org/,svgs/milwaukee-rowing-club-juniors.svg
@@ -1494,7 +1494,7 @@ norfolk-collegiate-school,Norfolk Collegiate School,USA,"Norfolk, VA",High Schoo
 north-allegheny-high-school,North Allegheny High School,USA,"Pittsburgh, PA",High Schools & Scholastic Crews,,svgs/north-allegheny-high-school.svg
 north-arlington-high-school,North Arlington High School,USA,"North Arlington, NJ",High Schools & Scholastic Crews,,svgs/north-arlington-high-school.svg
 north-catholic-high-school,North Catholic High School,USA,"Pittsburgh, PA",High Schools & Scholastic Crews,,svgs/north-catholic-high-school.svg
-north-creek-high-school,North Creek High School,USA,"Bothell, WA",High Schools & Scholastic Crews,https://northcreek.nsd.org/athletics/teams/spring-sports/crew-team,svgs/north-creek-high-school.svg
+north-creek-high-school,North Creek High School,USA,"Bothell, WA",High Schools & Scholastic Crews,,svgs/north-creek-high-school.svg
 north-orlando-rowing-boys,North Orlando Rowing - Boys,USA,"Orlando, FL",High Schools & Scholastic Crews,,svgs/north-orlando-rowing-boys.svg
 north-orlando-rowing-girls,North Orlando Rowing - Girls,USA,"Orlando, FL",High Schools & Scholastic Crews,,svgs/north-orlando-rowing-girls.svg
 north-channel-community-rowing,North Channel Community Rowing,USA,"Evanston, IL",High Schools & Scholastic Crews,https://www.nccrowing.org/,svgs/north-channel-community-rowing.svg
@@ -1947,7 +1947,7 @@ aberdeen-university,Aberdeen University,Great Britain,"Aberdeen, Scotland",Unive
 aberystwyth-university,Aberystwyth University,Great Britain,"Aberystwyth, Wales",Universities,,svgs/aberystwyth-university.svg
 anglia-ruskin-university,Anglia Ruskin University,Great Britain,"Cambridge, England",Universities,http://angliaruskinbc.com/,svgs/anglia-ruskin-university.svg
 bath-university,Bath University,Great Britain,"Bath, England",Universities,,svgs/bath-university.svg
-bournemouth-university,Bournemouth University,Great Britain,"Bournemouth, England",Universities,http://www.bubc.co.uk/,svgs/bournemouth-university.svg
+bournemouth-university,Bournemouth University,Great Britain,"Bournemouth, England",Universities,https://bournemouth.ac.uk/why-bu/sportbu/find-sport-or-class/boat-club,svgs/bournemouth-university.svg
 brunel-university,Brunel University,Great Britain,"Uxbridge, Middlesex, England",Universities,,svgs/brunel-university.svg
 cambridge-university-men-women-lightweights-and-combined,"Cambridge University - Men, Women, Lightweights & Combined",Great Britain,"Cambridge, England",Universities,http://www.cubc.org.uk/,svgs/cambridge-university-men-women-lightweights-and-combined.svg
 cardiff-metropolitan-university,Cardiff Metropolitan University,Great Britain,"Cardiff, Wales",Universities,https://www.cardiffmetsu.co.uk/,svgs/cardiff-metropolitan-university.svg
@@ -1985,7 +1985,7 @@ sheffield-university,Sheffield University,Great Britain,"Sheffield, England",Uni
 southampton-solent-university,Southampton Solent University,Great Britain,"Southampton, Hampshire, England",Universities,http://www.solentboatclub.co.uk/,svgs/southampton-solent-university.svg
 southampton-university,Southampton University,Great Britain,"Southampton, Hampshire, England",Universities,https://subc.co.uk/,svgs/southampton-university.svg
 staffordshire-university,Staffordshire University,Great Britain,"Stoke-on-Trent, Staffordshire, England",Universities,,svgs/staffordshire-university.svg
-strathclyde-university,Strathclyde University,Great Britain,"Glasgow, Scotland",Universities,http://www.strathclydeubc.co.uk/,svgs/strathclyde-university.svg
+strathclyde-university,Strathclyde University,Great Britain,"Glasgow, Scotland",Universities,https://www.strathunion.com/sports-union/club-sport/7084,svgs/strathclyde-university.svg
 stirling-university,Stirling University,Great Britain,"Stirling, Scotland",Universities,,svgs/stirling-university.svg
 swansea-university,Swansea University,Great Britain,"Swansea, Wales",Universities,,svgs/swansea-university.svg
 university-of-birmingham,University of Birmingham,Great Britain,"Birmingham, England",Universities,,svgs/university-of-birmingham.svg
@@ -2232,7 +2232,7 @@ stirling-rowing-club,Stirling Rowing Club,Great Britain,"Stirling, Scotland",Row
 stoke-rowing-association-trentham-boat-club,Stoke Rowing Association | Trentham Boat Club,Great Britain,"Trentham, Stoke-on-Trent, England",Rowing Clubs,http://www.trenthamboatclub.co.uk/,svgs/stoke-rowing-association-trentham-boat-club.svg
 stourport-boat-club,Stourport Boat Club,Great Britain,"Stourport-on-Severn, Worcestershire, England",Rowing Clubs,http://www.stourportbc.co.uk/,svgs/stourport-boat-club.svg
 stratford-upon-avon-rowing-club,Stratford-upon-Avon Rowing Club,Great Britain,"Stratford-upon-Avon, England",Rowing Clubs,http://www.stratford-rowing.co.uk/,svgs/stratford-upon-avon-rowing-club.svg
-strathclyde-park-rowing-club,Strathclyde Park Rowing Club,Great Britain,"Motherwell, Lanarkshire, Scotland",Rowing Clubs,http://www.sp-rc.co.uk//,svgs/strathclyde-park-rowing-club.svg
+strathclyde-park-rowing-club,Strathclyde Park Rowing Club,Great Britain,"Motherwell, Lanarkshire, Scotland",Rowing Clubs,https://strathclydeparkrc.co.uk/,svgs/strathclyde-park-rowing-club.svg
 talkin-tarn-amateur-rowing-club,Talkin Tarn Amateur Rowing Club,Great Britain,"Brampton, Northumberland, England",Rowing Clubs,,svgs/talkin-tarn-amateur-rowing-club.svg
 taunton-rowing-club,Taunton Rowing Club,Great Britain,"Taunton, Somerset, England",Rowing Clubs,http://tauntonrowingclub.com/,svgs/taunton-rowing-club.svg
 tay-rowing-club,Tay Rowing Club,Great Britain,"Perth, Scotland",Rowing Clubs,https://www.facebook.com/tayrowingclub/,svgs/tay-rowing-club.svg
@@ -2242,7 +2242,7 @@ thames-tradesmen-s-rowing-club,Thames Tradesmen's Rowing Club,Great Britain,"Chi
 thames-valley-park-rowing-club,Thames Valley Park Rowing Club,Great Britain,"Kennetside, Reading, England",Rowing Clubs,http://www.rtr-tvp.co.uk/,svgs/thames-valley-park-rowing-club.svg
 tideway-scullers-school,Tideway Scullers School,Great Britain,"Chiswick, London, England",Rowing Clubs,http://www.tidewayscullers.com/,svgs/tideway-scullers-school.svg
 torquay-rowing-club,Torquay Rowing Club,Great Britain,"Torquay, Devon, England",Rowing Clubs,http://www.torquayrowingclub.co.uk/,svgs/torquay-rowing-club.svg
-trafford-rowing-club,Trafford Rowing Club,Great Britain,"Sale, Manchester, England",Rowing Clubs,http://www.traffordrc.org/,svgs/trafford-rowing-club.svg
+trafford-rowing-club,Trafford Rowing Club,Great Britain,"Sale, Manchester, England",Rowing Clubs,https://traffordrowing.club/,svgs/trafford-rowing-club.svg
 trent-rowing-club,Trent Rowing Club,Great Britain,"Burton-on-Trent, Staffordshire, England",Rowing Clubs,http://www.trentrc.org/,svgs/trent-rowing-club.svg
 trentham-boat-club,Trentham Boat Club,Great Britain,"Trentham Gardens, Staffordshire, England",Rowing Clubs,http://www.trenthamboatclub.co.uk/,svgs/trentham-boat-club.svg
 twickenham-rowing-club,Twickenham Rowing Club,Great Britain,"Twickenham, Middlesex, England",Rowing Clubs,http://www.twickenhamrc.co.uk/,svgs/twickenham-rowing-club.svg
@@ -2345,7 +2345,7 @@ winchester-college,Winchester College,Great Britain,"Winchester, Hampshire, Engl
 windsor-boys-school,Windsor Boys School,Great Britain,"Windsor, England",School & Junior Rowing Programs,,svgs/windsor-boys-school.svg
 wycliffe-college,Wycliffe College,Great Britain,"Wycliffe, Gloucestershire, England",School & Junior Rowing Programs,http://www.wycliffe.co.uk/rowing/,svgs/wycliffe-college.svg
 yarm-school,Yarm School,Great Britain,"Yarm, Stockton-on-Tees, England",School & Junior Rowing Programs,https://www.yarmschool.org/prep/extra-curricular/sport/,svgs/yarm-school.svg
-cork-institute-of-technology,Cork Institute of Technology,Ireland,"Cork, Ireland",Universities,http://www.cit.ie/index.cfm/action/page/aID/194/level/page/pageid/375/Content_Key/709/type/Page/PaGeName/Sports_&_Leisure.html,
+cork-institute-of-technology,Cork Institute of Technology,Ireland,"Cork, Ireland",Universities,https://clubs.mtu.ie/clubs/cork/rowing,
 dublin-city-university,Dublin City University,Ireland,"Dublin, Ireland",Universities,http://www.dcu.ie/,
 dublin-institute-of-technology,Dublin Institute of Technology,Ireland,"Dublin, Ireland",Universities,https://www.facebook.com/DITrowing,svgs/dublin-institute-of-technology.svg
 national-university-of-ireland-galway,"National University of Ireland, Galway",Ireland,"Galway, Ireland",Universities,https://www.facebook.com/NUIGBoatClub,svgs/national-university-of-ireland-galway.svg
@@ -2860,7 +2860,7 @@ espoon-soutajat-esbo-roddare,Espoon Soutajat - Esbo Roddare,Finland,Espoo,Rowing
 hameenlinnan-soutajat,Hämeenlinnan Soutajat,Finland,Turenki,Rowing Clubs,http://hameenlinnansoutajat.sporttisaitti.com/,svgs/hameenlinnan-soutajat.svg
 jamsanjoen-soutuveikot,Jämsänjoen Soutuveikot,Finland,Jämsä,Rowing Clubs,,
 lappajarven-veikot,Lappajärven Veikot,Finland,Lappajärvi,Rowing Clubs,,svgs/lappajarven-veikot.svg
-lappeenrannan-soutajat,Lappeenrannan Soutajat,Finland,Lappeenranta,Rowing Clubs,http://lappeenrannansoutajat.sporttisaitti.com/,svgs/lappeenrannan-soutajat.svg
+lappeenrannan-soutajat,Lappeenrannan Soutajat,Finland,Lappeenranta,Rowing Clubs,https://www.lappeenrannansoutajat.fi/,svgs/lappeenrannan-soutajat.svg
 nesteen-soutajat,Nesteen Soutajat,Finland,Porvoo/Naantali,Rowing Clubs,,svgs/nesteen-soutajat.svg
 pargas-roddklubb,Pargas Roddklubb,Finland,Malmnäs,Rowing Clubs,http://www.pargasroddklubb.fi/,
 soutuseura-smark,Soutuseura SMARK,Finland,Helsinki,Rowing Clubs,http://www.smark.fi/,svgs/soutuseura-smark.svg
@@ -3085,7 +3085,7 @@ tours-aviron-club,Tours Aviron Club,France,Tours,Rowing Clubs,,svgs/tours-aviron
 union-nautique-cambrai,Union Nautique Cambrai,France,Nord - Pas de Calais,Rowing Clubs,,svgs/union-nautique-cambrai.svg
 union-nautique-montalbanaise,Union Nautique Montalbanaise,France,Montauban,Rowing Clubs,,svgs/union-nautique-montalbanaise.svg
 union-sportive-du-mans,Union Sportive du Mans,France,Le Mans,Rowing Clubs,,svgs/union-sportive-du-mans.svg
-union-sportive-metropolitaine-des-transports-parisiens,Union Sportive Metropolitaine des Transports Parisiens,France,Joinville-le-Pont,Rowing Clubs,http://usmtaviron.free.fr/,svgs/union-sportive-metropolitaine-des-transports-parisiens.svg
+union-sportive-metropolitaine-des-transports-parisiens,Union Sportive Metropolitaine des Transports Parisiens,France,Joinville-le-Pont,Rowing Clubs,,svgs/union-sportive-metropolitaine-des-transports-parisiens.svg
 union-sportive-de-ris-orangis-aviron,Union Sportive de Ris-Orangis Aviron,France,Ris-Orangis,Rowing Clubs,,svgs/union-sportive-de-ris-orangis-aviron.svg
 union-sportive-de-toul-aviron,Union Sportive de Toul Aviron,France,"Toul, Lorraine",Rowing Clubs,http://ustoulaviron.weebly.com/,svgs/union-sportive-de-toul-aviron.svg
 ur-yoko,Ur-Yoko,France,Saint-Jean de Luz,Rowing Clubs,,svgs/ur-yoko.svg
@@ -3133,7 +3133,7 @@ eisenbahn-sportverein-schmockwitz-e-v,Eisenbahn-Sportverein Schmöckwitz e.V.,Ge
 erster-kieler-ruder-club-von-1862-e-v,Erster Kieler Ruder-Club von 1862 e. V.,Germany,Kiel,Rowing Clubs,http://www.ekrc.de/,svgs/erster-kieler-ruder-club-von-1862-e-v.svg
 eschweger-ruderverein-e-v,Eschweger Ruderverein e.V.,Germany,Eschwege,Rowing Clubs,http://www.eschweger-ruderverein.de/,svgs/eschweger-ruderverein-e-v.svg
 essen-werdener-ruder-club-von-1896-e-v,Essen-Werdener Ruder-Club von 1896 e.V.,Germany,Essen,Rowing Clubs,http://www.ewrc.de/,svgs/essen-werdener-ruder-club-von-1896-e-v.svg
-florsheimer-ruderverein-08-e-v,Flörsheimer Ruderverein 08 e.V.,Germany,Flörsheim am Main,Rowing Clubs,http://www.floersheimerruderverein.de/,svgs/florsheimer-ruderverein-08-e-v.svg
+florsheimer-ruderverein-08-e-v,Flörsheimer Ruderverein 08 e.V.,Germany,Flörsheim am Main,Rowing Clubs,,svgs/florsheimer-ruderverein-08-e-v.svg
 frankfurter-ruderclub-von-1882-e-v,Frankfurter Ruderclub von 1882 e.V.,Germany,Frankfurt (Oder),Rowing Clubs,http://www.frcvon1882.de/,svgs/frankfurter-ruderclub-von-1882-e-v.svg
 frankfurter-ruderclub-von-1884-e-v,Frankfurter Ruderclub von 1884 e.V.,Germany,"Sachsenhausen, Frankfurt am Main",Rowing Clubs,http://www.frc84.de/,svgs/frankfurter-ruderclub-von-1884-e-v.svg
 frankfurter-ruder-club-fechenheim-1887-e-v,Frankfurter Ruder-Club Fechenheim 1887 e.V.,Germany,Frankfurt am Main,Rowing Clubs,http://www.frcf.de/,svgs/frankfurter-ruder-club-fechenheim-1887-e-v.svg
