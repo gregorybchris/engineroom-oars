@@ -4299,7 +4299,7 @@ radcliffe-crew,Radcliffe Crew,USA,"Cambridge, MA",Colleges & Universities,https:
 winthrop-house,Winthrop House,USA,"Cambridge, MA",Colleges & Universities,https://winthrop.harvard.edu/about,svgs/winthrop-house.svg
 cincinnati-rowing-club-usa,Cincinnati Rowing Club,USA,"Newport, KY",Rowing Clubs,https://www.cincinnatirowing.org/,svgs/cincinnati-rowing-club-usa.svg
 pegasus-rowing-club,Pegasus Rowing Club,USA,"Berwyn, PA",Rowing Clubs,https://pegasusrowing.com/,
-boone-crew-braves-rowing-inc-bri,"Boone Crew/ Braves Rowing, Inc. (BRI)",USA,"Orlando, FL",Rowing Clubs,https://www.boonerowing.com/,
+boone-crew-braves-rowing-inc-bri,Boone High School / Braves Rowing,USA,"Orlando, FL",Rowing Clubs,https://www.boonerowing.com/,
 winter-park-crew,Winter Park Crew,USA,"Casselberry, FL",Rowing Clubs,https://www.winterparkcrew.org/,svgs/winter-park-crew.svg
 cincinnati-jr-rowing-club-inc,"Cincinnati Jr. Rowing Club, Inc.",USA,"Newport, KY",High Schools & Scholastic Crews,https://www.cjrc.us/,svgs/cincinnati-jr-rowing-club-inc.svg
 rochester-rowing-club-minnesota,"Rochester Rowing Club, Minnesota",USA,"Rochester, MN",Rowing Clubs,https://rrcmn.org/,svgs/rochester-rowing-club-minnesota.svg
@@ -4313,12 +4313,10 @@ delta-sculling-center,Delta Sculling Center,USA,"Stockton, CA",Rowing Clubs,http
 next-level-rowing,Next Level Rowing,USA,"South Dartmouth, MA",Rowing Clubs,https://nextlevelrowing.com/,
 b-cc-high-school-crew-boosters,B-CC High School Crew Boosters,USA,"Chevy Chase, MD",High Schools & Scholastic Crews,https://www.bcccrew.org/,
 sacred-heart-academy-bryn-mawr,Sacred Heart Academy - Bryn Mawr,USA,"Bryn Mawr, PA",High Schools & Scholastic Crews,https://www.mightycause.com/organization/Shacrew,svgs/sacred-heart-academy-bryn-mawr.svg
-villanova-wildcat-rowing-association,Villanova-Wildcat Rowing Association,USA,"Villanova, PA",Rowing Clubs,https://villanova.com/sports/womens-rowing,
 st-edward-high-school,St. Edward High School,USA,"Lakewood, OH",High Schools & Scholastic Crews,https://www.stedwardeagles.com/sports/rowing-spring/varsity/,
 hilton-head-island-crew,Hilton Head Island Crew,USA,"Bluffton, SC",Rowing Clubs,https://www.hhicrew.com/,
 clemson-rowing-association,Clemson Rowing Association,USA,"Seneca, SC",Rowing Clubs,https://curawebmaster.wixsite.com/clemsoncrew,
 ucla-rowing,UCLA Rowing,USA,"Marina del Rey, CA",Rowing Clubs,https://www.uclamensrowing.com/,svgs/ucla-rowing.svg
-cri-row-boston,CRI- Row Boston,USA,"Boston, MA",Rowing Clubs,https://communityrowing.org/,
 mit-rowing-club,MIT Rowing Club,USA,"Cambridge, MA",Rowing Clubs,https://www.facebook.com/mitrowingclub/,
 gray-knights-rowing-club-usa,Gray Knights Rowing Club,USA,"Glen Echo, MD",Rowing Clubs,https://www.grayknightsrowingclub.com/,svgs/gray-knights-rowing-club-usa.svg
 boys-latin-of-philadelphia,Boys' Latin of Philadelphia,USA,"Philadelphia, PA",Rowing Clubs,https://www.boyslatin.org/student-life/athletics,svgs/boys-latin-of-philadelphia.svg
@@ -4379,7 +4377,7 @@ orleans-sweeps-and-sculls,Orleans Sweeps and Sculls,USA,"Orleans, MA",Rowing Clu
 central-connecticut-rowing,Central Connecticut Rowing,USA,"Middletown, CT",Rowing Clubs,https://www.centralctrowing.com/,
 firebird-rowing-club,Firebird Rowing Club,USA,"Bensalem, PA",Rowing Clubs,https://www.holyghostprep.org/admissions/summer-program/firebird-rowing-club-registration,
 dc-high-performance-group,DC High Performance Group,USA,"Arlington, VA",Rowing Clubs,https://www.dchpgroup.com/,
-brattleboro-row-boc,Brattleboro ROW-BOC,USA,"Brattleboro, VT",Rowing Clubs,https://brattleborooutingclub.org/rowing/,
+brattleboro-row-boc,Brattleboro Rowing,USA,"Brattleboro, VT",Rowing Clubs,https://brattleborooutingclub.org/rowing/,
 hatchets-training-centre,Hatchets Rowing Centre,Canada,"Port Carling, ON",Rowing Clubs,https://www.hatchetsrowing.com/,
 allies-with-oars,Allies with Oars,USA,"Washington, DC",Rowing Clubs,https://www.steadystatenetwork.com/hocr,
 gvyrs-lambrick-park-secondary-school,GVYRS-Lambrick Park Secondary School,Canada,"Victoria, BC",High School & Junior Programs,https://lambrickpark.sd61.bc.ca/,
@@ -4388,7 +4386,6 @@ syracrew,Syracrew,USA,"Syracuse, NY",Rowing Clubs,https://www.facebook.com/Syrac
 row-bladensburg,Row Bladensburg,USA,"Bladensburg, MD",Rowing Clubs,https://www.rowbladensburg.org/,
 westlane-secondary-school,Westlane Secondary School,Canada,"Niagara Falls, ON",High School & Junior Programs,https://westlane.dsbn.org/,
 hilliard-rowing-association,Hilliard Rowing Association,USA,"Powell, OH",Rowing Clubs,https://www.buckeyerowingclub.com/,svgs/hilliard-rowing-association.svg
-university-of-pennsylvania-1980-s-lightweight-alumni,University of Pennsylvania 1980's Lightweight Alumni,USA,"Washington D.C., DC",Colleges & Universities,https://www.facebook.com/FriendsOfPennLightweightRowing/,
 blue-goose-boat-club,Blue Goose Boat Club,USA,"Greene, ME",Rowing Clubs,http://bluegooseboatclub.blogspot.com/,
 holston-rowing-club,Holston Rowing Club,USA,"Kingsport, TN",Rowing Clubs,https://holstonrowingclub.com/,
 serbia,Serbia,Serbia,Serbia,Rowing Clubs,https://www.serbian-rowing.org.rs/,svgs/serbia.svg
@@ -4448,7 +4445,7 @@ west-point-grey-academy,West Point Grey Academy,Canada,"Vancouver, BC",High Scho
 university-of-new-brunswick,University of New Brunswick,Canada,"Fredericton, NB",Colleges & Universities,https://www.unb.ca/fredericton/redsrec/openrec/sport-clubs/rowing.html,
 all-cape-rowing-llc,"All Cape Rowing, LLC",USA,"Centerville, MA",Rowing Clubs,https://www.capecodrowing.org/,
 cegep-du-vieux-montreal,Cégep du Vieux Montréal,Canada,"Montreal, QC",Rowing Clubs,https://www.cvm.qc.ca/,
-jackson-hole-rowing-club,Jackson Hole Rowing Club,USA,"Jackson, WY",Rowing Clubs,https://x.com/jacksonholebc,
+jackson-hole-rowing-club,Jackson Hole Boat Club,USA,"Jackson, WY",Rowing Clubs,https://x.com/jacksonholebc,
 university-of-pennsylvania-lightweight-alumni,University of Pennsylvania Lightweight Alumni,USA,"Oyster Bay, NY",Colleges & Universities,https://www.facebook.com/FriendsOfPennLightweightRowing/,
 proctor-academy,Proctor Academy,USA,"Sunapee, NH",High Schools & Scholastic Crews,https://www.proctoracademy.org/athletics/athletics-detail,
 washington-canoe-club,Washington Canoe Club,USA,"Washington, DC",Rowing Clubs,https://www.washingtoncanoeclub.org/,
@@ -4463,20 +4460,17 @@ cegep-de-l-assomption,Cégep de L'Assomption,Canada,"Terrebonne, QC",Rowing Club
 holy-name-of-mary-college-school,Holy Name of Mary College School,Canada,"Misssissauga, ON",High School & Junior Programs,https://www.holynameofmarycollegeschool.com/,
 holy-rosary-high-school,Holy Rosary High School,Canada,"Lloydminster, AB",High School & Junior Programs,https://meridiansource.ca/2025/02/14/rosary-rowers-now-have-a-home/,
 philip-pocock-catholic-secondary-school,Philip Pocock Catholic Secondary School,Canada,"Mississauga, ON",High School & Junior Programs,https://pocok.dpcdsb.org/,
-saskatoon-eagles-rowing,Saskatoon Eagles Rowing,Canada,"Saskatoon, SK",Rowing Clubs,http://www.saskatoonrowingclub.com/,
 colgate-university-mens-crew,Colgate University Mens Crew,USA,"Hamilton, NY",Colleges & Universities,https://www.facebook.com/CUmcrew/,svgs/colgate-university-mens-crew.svg
 bishop-moore-catholic-high-school,Bishop Moore Catholic High School,USA,"Orlando, FL",High Schools & Scholastic Crews,https://www.bishopmoore.org/athletics/,
 greater-victoria-youth-rowing-society,Greater Victoria Youth Rowing Society,Canada,"Victoria, BC",High School & Junior Programs,https://www.gvyrs.ca/,
 esquimalt-high-school,Esquimalt High School,Canada,"Victoria, BC",High School & Junior Programs,https://esquimalt.sd61.bc.ca/activities-clubs/athletics/rowing/,
 louisiana-school-for-math-science-and-the-arts,"Louisiana School for Math, Science, and the Arts",USA,"natchitoches, LA",High Schools & Scholastic Crews,https://www.lsmsa.edu/,
-saratoga-rowing,Saratoga Rowing,USA,"Saratoga Springs, NY, NY",Rowing Clubs,https://club.saratogarowing.com/,
 el-salvador-rowing-federation,El Salvador Rowing Federation,El Salvador,SAN SALVADOR,Rowing Clubs,https://www.facebook.com/RemoElSalvador/,svgs/el-salvador-rowing-federation.svg
 mckeel-academy,McKeel Academy,USA,"Lakeland, FL",High Schools & Scholastic Crews,https://www.mckeelathletics.net/,
 central-memorial-high-school,Central Memorial High School,Canada,"Calgary, AB",High School & Junior Programs,https://centralmemorial.cbe.ab.ca/,
 sacred-heart-academy,Buffalo Academy of the Sacred Heart,USA,"Buffalo, NY",High Schools & Scholastic Crews,https://www.sacredheartacademy.org/apps/pages/index.jsp?uREC_ID=1113120&type=d&pREC_ID=1390416,
 ability360-inc,Ability360 Inc.,USA,"Phoenix, AZ",Rowing Clubs,https://ability360.org/360outdoors/,
 hungarian-rowing-federation,Hungarian Rowing Federation,Hungary,Budapest,Rowing Clubs,https://www.hunrowing.hu/,svgs/hungarian-rowing-federation.svg
-henley-island-freaks-rc,Henley Island Freaks RC,Canada,"St Catharines, ON",Rowing Clubs,https://stcatharinesrowingclub.org/,
 belville-community-rowing,Belville Community Rowing,USA,"Belville, NC",Rowing Clubs,https://belvillecommunityrowing.org/,
 pend-oreille-rowing-and-paddling-association,Pend Oreille Rowing and Paddling Association,USA,"Priest River, ID",Rowing Clubs,https://www.porpa.org/,
 beal-ss,H.B. Beal Secondary School,Canada,"London, ON",Rowing Clubs,https://beal.tvdsb.ca/,
@@ -4507,7 +4501,6 @@ ventura-canoe-and-kayak-club,Ventura Canoe & Kayak Club,USA,"Ventura, CA",Rowing
 boston-university-women-s-crew,Boston University - Women,USA,"Boston, MA",Colleges & Universities,https://goterriers.com/sports/womens-crew,svgs/boston-university-women-s-crew.svg
 old-dominion-boat-club,Old Dominion Boat Club,USA,"Alexandria, VA",Rowing Clubs,https://www.olddominionboatclub.com/,
 forest-hills-eastern-crew,Forest Hills Eastern Crew,USA,"Ada, MI",Rowing Clubs,https://www.fherowing.org/,svgs/forest-hills-eastern-crew.svg
-embry-riddle-aeronautical-university,Embry-Riddle Aeronautical University,USA,"Daytona Beach, FL",Colleges & Universities,https://erauathletics.com/,
 central-florida-mens-rowing,Central Florida Mens Rowing,USA,"Orlando, FL",Rowing Clubs,https://www.centralfloridarowing.com/,svgs/central-florida-mens-rowing.svg
 university-of-tennessee-women,University of Tennessee Women,USA,"Knoxville, TN",Colleges & Universities,https://utsports.com/sports/womens-rowing,svgs/university-of-tennessee-women.svg
 ruderverein-austria,Ruderverein Austria,Austria,"Vienna, 4",Rowing Clubs,https://www.ruderverein-austria.at/,svgs/ruderverein-austria.svg
