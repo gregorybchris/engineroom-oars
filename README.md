@@ -22,5 +22,3 @@ If a design is wrong, or you'd like to send one in, please get in touch through 
 
 - `svgs/`: every blade design, one SVG per club
 - `database.csv`: every club, with its name, country, location, type of club, website, and design
-
-— Chris Gregory
