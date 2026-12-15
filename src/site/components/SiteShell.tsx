@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 import { Link, type Page } from "../router";
 
 /** The public page's window: the logo goes home, and Home, Contact and About sit beside the theme switch.
- * On phones Home and About are icons and Contact keeps its word; from 640px up all three have words. */
+ * On phones all three are icons; from 640px up they have words. */
 export const SiteShell = forwardRef<HTMLDivElement, { page: Page; children: React.ReactNode }>(function SiteShell({ page, children }, ref) {
   const on = "border-border-strong bg-hover";
   // On phones an icon, 40px tall and 36px wide so four buttons fit beside the logo at 320px;
@@ -31,13 +31,14 @@ export const SiteShell = forwardRef<HTMLDivElement, { page: Page; children: Reac
               </Link>
             </Button>
           </Tip>
-          <Button asChild className={cn("h-10 px-2.5 sm:h-8 sm:px-3", page === "contact" && on)}>
-            <Link href="/contact" aria-label="Contact" aria-current={page === "contact" ? "page" : undefined}>
-              <Mail className="text-subtle" />
-              {/* The word shows from 360px up; narrower phones get the icon alone. */}
-              <span className="hidden min-[360px]:inline">Contact</span>
-            </Link>
-          </Button>
+          <Tip label="Contact">
+            <Button asChild className={cn(iconOnPhones, page === "contact" && on)}>
+              <Link href="/contact" aria-label="Contact" aria-current={page === "contact" ? "page" : undefined}>
+                <Mail />
+                <span className="hidden sm:inline">Contact</span>
+              </Link>
+            </Button>
+          </Tip>
           <Tip label="About">
             <Button asChild className={cn(iconOnPhones, page === "about" && on)}>
               <Link href="/about" aria-label="About EngineRoom Oars" aria-current={page === "about" ? "page" : undefined}>
